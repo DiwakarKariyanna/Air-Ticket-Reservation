@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+   <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>Flight Booking</title>
+       <link rel="stylesheet" href="registerstyle.css">
+   </head>
+  <body>
+    <header class="head">
+        <ul id="navbar">
+            <li><a href="signinup.html"><b>Home</b></a></li>
+            <li><a href="contact.html"><b>Contacts</b></a>
+              <ul>
+                <li><a href="#"><b>Address</b></a></li>
+              </ul>
+            </li>
+
+           
+           
+            <li><a href="index4.html"><b>About</b></a></li>
+        </ul>
+    </header>
+
+      <div class="register">
+        <form action="login_process.php" method="post"></form>
+            <label for="First Name" class="label1">First Name
+            </label>
+            <input class="f1" type="text" name="First Name"></input>
+            <label for="Last Name" class="label2">Last Name
+            </label>
+            <input class="f2" type="text" name="Last Name"></input>
+            <label for="New Password" class="label3">New Password
+            </label>
+            <input class="f3" type="password" name="New Password"></input>
+            <label for="Re-enter New Password" class="label4">Re-enter<br> New Password
+            </label>
+            <input class="f4" type="password" name="Re-enter New Password"></input>
+            <label for="G-Mail" class="label5">G-Mail
+            </label>
+            <input class="f5" type="text" name="G-Mail"></input>
+            <label for="Cell No." class="label6">Cell No.
+            </label>
+            <input class="f6" type="text" name="Cell No."></input>
+            <label for="DOB" class="label7">DOB
+            </label>
+            <input class="f7" type="date" name="DOB"></input>
+            <label for="user id" class="label8">User Id:
+            </label>
+            <input class="f8" type="text" name="user id"></input>
+            <div id="captcha"></div>
+            <input type="text" id="userInput" placeholder="Enter CAPTCHA">
+            <a href="signinup.html"><button onclick="checkCaptcha()" id="check">Submit</button></a>
+        </form>
+      
+   
+   </div>
+   <script src="index.js"></script>
+     </body>
+</html>

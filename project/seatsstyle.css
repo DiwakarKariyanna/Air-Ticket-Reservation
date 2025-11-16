@@ -1,0 +1,489 @@
+body{
+
+    background: url('b12.jpg');
+    background-repeat:repeat-y;
+	background-size: 1550px 750px;
+	width:100%;
+	height:250%;
+	overflow-x: hidden;
+}
+#navbar ul {
+    display: none;
+    background-color: rgb(0, 17, 255);
+    position: absolute;        
+    top: 100%;
+    }
+    #navbar li:hover ul { display: block; }
+    #navbar, #navbar ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    }
+    #navbar {
+    position: absolute;
+    left:0%;
+    height: 30px;
+    padding-left: 25px;
+    min-width: 470px;
+    }
+    #navbar li {
+    float: left;
+    position: relative;
+    height: 100%;
+    }
+    #navbar li a {
+    font-size: 1.2rem;
+    display: block;
+    padding: 6px;
+    width: 120px;
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    }
+    #About li a{
+    padding: 6px;
+    width: 100px;
+    color: #046ef9;
+    text-decoration: none;
+    text-align: center;
+    }
+    #navbar ul li { float: none; }
+    /* #navbar li:hover { background-color: rgb(0, 47, 255); } */
+    #navbar ul li:hover { background-color: #666; }
+.img1{
+    width: 120px;
+    height: 120px;
+    position: relative;
+    left:35%;
+}
+.header
+{
+  
+    width:87%;
+    height:150px;
+    position:absolute;
+    top:12%;
+    left:3%;
+}
+.passenger
+{
+        border-radius:20px;
+        border:3px solid black;
+    width:20%;
+    height:150px;
+    position:absolute;
+    top:0%;
+    left:3%;
+    background-color: rgb(65, 63, 63);
+    box-shadow: 0px 0px 10px 2px rgb(0, 0, 0.1);
+}
+.amount
+{
+    border:3px solid black;
+    width:20%;
+    height:150px;
+    position:absolute;
+    top:0%;
+    left:27%;
+    border-radius:20px;
+    background-color: rgb(33, 171, 91);
+    box-shadow: 0px 0px 10px 2px rgb(0, 0, 0.1);
+}
+.flights
+{
+    border:2px solid black;
+    width:20%;
+    height:150px;
+    position:absolute;
+    top:0%;
+    left: 51%;
+    border-radius:20px;
+    background-color: rgb(234, 58, 10);
+    box-shadow: 0px 0px 10px 2px rgb(0, 0, 0.1);
+}
+.seats
+{
+    border:2px solid black;
+    width:20%;
+    height:150px;
+    position:absolute;
+    top:0%;
+    left:75%;
+    border-radius:20px;
+    background-color: violet;
+    box-shadow: 0px 0px 10px 2px rgb(0, 0, 0.1);
+}
+.p1{
+        color:white;
+        position:absolute;
+        top:15%;
+        left:15%;
+        font-size: 2rem;
+}
+.p2{
+    color:white;
+    position:absolute;
+    top:45%;
+    left:50%;
+    font-size:2rem;
+}
+.a1{
+    color:white;
+    position:absolute;
+    top:15%;
+    left:20%;
+    font-size: 2rem;
+}
+.a2{
+    color:white;
+    position:absolute;
+    top:45%;
+    left:30%;
+    font-size:2rem;
+}
+.f1
+{
+    color:white;
+    position:absolute;
+    top:15%;
+    left:30%;
+    font-size: 2rem;
+}
+.f2{
+    color:white;
+    position:absolute;
+    top:45%;
+    left:38.5%;
+    font-size:2rem;
+}
+.aa1
+{
+    color:white;
+    position:absolute;
+    top:15%;
+    left:8%;
+    font-size: 2rem;
+}
+.aa2{
+    color:white;
+    position:absolute;
+    top:45%;
+    left:45%;
+    font-size:2rem;
+}
+.grid-container{
+    display: grid;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top:35%;
+    background-color: rgba(23, 79, 248, 0.263);
+    border-radius: 10%;
+}
+#text{
+    color: white;
+    font-size: 1.5rem;
+}
+#text1{
+    color: white;
+    font-size: 1.5rem;
+}
+
+#text2{
+    color: white;
+    font-size: 1.5rem;
+}
+#text3{
+    color: white;
+    font-size: 1.5rem;
+}
+#text4{
+    color: white;
+    font-size: 1.5rem;
+}
+.d00{
+    
+    width:88%;
+    height:5%;
+    position:absolute;
+    top:9%;
+    left:2.3%;
+}
+#text{
+    background-color: #fd06f1;
+    position: relative;
+    left:0%;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    border:1px solid black;
+    width: 25%;
+    height: 100%;
+    display: flex;
+    grid-gap: 5px;
+}
+#text1{
+    background-color: #fd06f1;
+    position: absolute;
+    top: 0%;
+    left:28%;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    border:1px solid black;
+    width: 15%;
+    height: 100%;
+}
+#text2{
+    background-color: #fd06f1;
+    position: absolute;
+    top: 0%;
+    left:46%;
+    font-style: italic;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    border:1px solid black;
+    width: 14%;
+    height: 100%;
+}
+#text3{
+    background-color: #fd06f1;
+    position: absolute;
+    top: 0%;
+    left:65%;
+    font-style: italic;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    border:1px solid black;
+    width: 15%;
+    height: 100%;
+}
+#text4{
+    background-color: #fd06f1;
+    position: absolute;
+    top: 0%;
+    left:86%;
+    font-style: italic;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    border:1px solid black;
+    width: 13%;
+    height: 100%;
+}
+#t1{
+    color: black;
+    position: absolute;
+    top: -50%;
+    left: 25%;
+    
+}
+#t2{
+    color: black;
+    position: absolute;
+    top: -50%;
+    left: 25%;
+    
+}
+#t3{
+    color: black;
+    position: absolute;
+    top: -50%;
+    left: 25%;
+    
+}
+#t4{
+    color: black;
+    position: absolute;
+    top: -50%;
+    left: 25%;
+    
+}
+#t5{
+    color: black;
+    position: absolute;
+    top: -50%;
+    left: 25%;
+    
+}
+.d11{
+     border-radius: 10%;;
+    border-radius: 10px;
+    position: absolute;
+    top:15%;
+    width:95%;
+    height: 15%;
+}
+.d22{
+    border-radius: 10px;
+    position: absolute;
+    top:32%;
+    width:95%;
+    height: 15%;
+}
+.d33{
+  border-radius: 10px;
+    position: absolute;
+    top:49%;
+    width:95%;
+    height: 15%;
+}
+.d44{
+
+    
+    border-radius: 10px;
+    position: absolute;
+    top:66%;
+    width:95%;
+    height: 15%;
+}
+.d55{
+    border-radius: 10px;
+      position: absolute;
+      top:83%;
+      width:95%;
+      height: 15%;
+  }
+  .d66{
+    border-radius: 10px;
+      position: absolute;
+      top:100%;
+      width:95%;
+      height: 15%;
+  }
+  .d77{
+    border-radius: 10px;
+      position: absolute;
+      top:117%;
+      width:95%;
+      height: 15%;
+  }
+  .d88{
+    border-radius: 10px;
+      position: absolute;
+      top:134%;
+      width:95%;
+      height: 15%;
+  }
+  .d99{
+    border-radius: 10px;
+      position: absolute;
+      top:151%;
+      width:95%;
+      height: 15%;
+  }
+  .d1010{
+    border-radius: 10px;
+      position: absolute;
+      top:168%;
+      width:95%;
+      height: 15%;
+  }
+  
+.c1{
+    background-color: white;
+    position: relative;
+    left:2%;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    border:1px solid black;
+    width: 25%;
+    height: 100%;
+    display: flex;
+    grid-gap: 5px;
+    box-shadow: 0px 0px 10px 2px rgb(0, 0, 0.1);
+}
+.c2{
+    background-color: white;
+    position: absolute;
+    top: 0%;
+    left:28%;
+    font-style: italic;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    border:1px solid black;
+    width: 15%;
+    height: 100%;
+    box-shadow: 0px 0px 10px 2px rgb(0, 0, 0.1);
+}
+.c3{
+    background-color: white;
+    position: absolute;
+    top: 0%;
+    left:44%;
+    font-style: italic;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    border:1px solid black;
+    width: 15%;
+    height: 100%;
+    box-shadow: 0px 0px 10px 2px rgb(0, 0, 0.1);
+}
+.c4{
+    background-color: white;
+    position: absolute;
+    top: 0%;
+    left:60%;
+    font-style: italic;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    border:1px solid black;
+    width: 20%;
+    height: 100%;
+    box-shadow: 0px 0px 10px 2px rgb(0, 0, 0.1);
+}
+.c5
+{
+         background-color: white;
+        position: absolute;
+        top: 0%;
+        left:81%;
+        font-style: italic;
+        border-radius: 10px;
+        font-size: 1.5rem;
+        border:1px solid black;
+        width: 15%;
+        height: 100%;
+        box-shadow: 0px 0px 10px 2px rgb(0, 0, 0.1);
+}
+#submit
+{
+        text-decoration: none;
+}
+.book
+{
+    background-color: transparent;
+    border-color: #FFA139;
+    color:rgb(96, 14, 14);
+    padding:10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size:16px;
+    margin:4px 2px;
+    cursor:pointer;
+    border-radius: 8px;
+    position: relative;
+    top:25%;
+    left:25%;
+}
+#c11{
+    position: fixed;
+    position: absolute;
+    top:30%;
+    left:1%;
+    color:rgba(26, 24, 24, 0.61);
+}
+#c12{
+    position: fixed;
+    position: relative;
+    top:30%;
+    right:1%;
+    color:rgba(26, 24, 24, 0.61);
+}
+.img{
+    width: 10%;
+    height: 100%;
+}
+.img1{
+    width: 18%;
+    height: 100%;
+ 
+}
